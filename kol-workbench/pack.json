@@ -1,0 +1,22 @@
+{
+  "name": "kol-workbench",
+  "version": "0.1.0",
+  "license": "MIT",
+  "brand": "Adventureretail（嘉兴砥石科技）",
+  "entry": "SKILL.md",
+  "kind": "content-production",
+  "status": "draft",
+  "created": "2026-12-16",
+  "routes": ["dsh", "pi"],
+  "modules": ["trend-scout", "script-designer", "director", "editor", "kol-desk", "publish-handoff"],
+  "templates": [
+    "templates/modules.md",
+    "templates/sample-teardown.md",
+    "templates/script-template.md",
+    "templates/kol-outreach.csv",
+    "templates/content-calendar.csv"
+  ],
+  "examples": ["examples/e2e-homepurifier-script.md"],
+  "related": ["xiaohongshu-publisher"],
+  "notes": "半自动：只产物料；拍摄/剪辑/发布/签约人工执行；热点与数据必须带来源+日期。"
+}
